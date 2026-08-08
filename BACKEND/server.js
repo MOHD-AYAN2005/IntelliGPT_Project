@@ -18,7 +18,7 @@ app.use("/api", chatRoutes);
 
 app.use(
     cors({
-        origin: "http://localhost:5173"
+        origin: "https://intelligpt-project-frontend.onrender.com"
     })
 );
 
