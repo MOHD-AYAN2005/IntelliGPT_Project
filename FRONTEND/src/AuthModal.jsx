@@ -14,8 +14,8 @@ function AuthModal({ onClose }) {
         e.preventDefault();
 
         const url = isLogin
-            ? "http://localhost:8080/auth/login"
-            : "http://localhost:8080/auth/signup";
+            ? "https://intelligpt-project-backend.onrender.com/auth/login"
+            : "https://intelligpt-project-backend.onrender.com/auth/signup";
 
         const body = isLogin
             ? {
